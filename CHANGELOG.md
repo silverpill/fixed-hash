@@ -8,8 +8,8 @@ The format is based on [Keep a Changelog].
 
 ### Changed
 
-- Updated `rand` to 0.10.
-- Changed MSRV to `1.85`.
+- Updated `rand` to 0.10 [#7](https://github.com/silverpill/fixed-hash/pull/7).
+- Changed MSRV to `1.85` and edition to 2024.
 
 ### Removed
 

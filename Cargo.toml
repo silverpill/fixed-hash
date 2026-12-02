@@ -5,7 +5,7 @@ description = "Macros to define custom fixed-size hash types"
 readme = "README.md"
 rust-version = "1.85"
 authors = ["Parity Technologies <admin@parity.io>"]
-edition = "2021"
+edition = "2024"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/silverpill/fixed-hash"
 
