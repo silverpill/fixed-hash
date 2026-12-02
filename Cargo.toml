@@ -1,13 +1,13 @@
 [package]
-name = "fixed-hash"
+name = "monero-fixed-hash"
 version = "0.8.0"
 description = "Macros to define custom fixed-size hash types"
 readme = "README.md"
 rust-version = "1.85"
 authors = ["Parity Technologies <admin@parity.io>"]
-edition = "2021"
+edition = "2024"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/paritytech/parity-common"
+repository = "https://github.com/silverpill/fixed-hash"
 
 [package.metadata.docs.rs]
 features = ["quickcheck", "api-dummy"]
@@ -20,7 +20,7 @@ static_assertions = { version = "1.0.0" }
 arbitrary = { version = "1.0", optional = true }
 
 [dev-dependencies]
-criterion = { version = "0.8.1" }
+criterion = { version = "0.7" }
 rand = { version = "0.10.0", default-features = false, features = ["std_rng"] }
 
 [features]

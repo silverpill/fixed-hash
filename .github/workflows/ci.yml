@@ -28,6 +28,25 @@ jobs:
           command: check
           args: --all-targets
 
+  check_msrv:
+    name: Check MSRV
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions-rs/toolchain@v1
+        with:
+          profile: minimal
+          toolchain: "1.85"
+          override: true
+
+      - name: Rust Cache
+        uses: Swatinem/rust-cache@c19371144df3bb44fab255c43d04cbc2ab54d1c4 # v2.9.1
+
+      - uses: actions-rs/cargo@v1
+        with:
+          command: check
+          args: --all-targets
+
   test:
     name: Test
     runs-on: ${{ matrix.os }}
@@ -69,14 +88,14 @@ jobs:
         with:
           command: test
 
-      - name: Test fixed-hash no_std
-        run: cargo test -p fixed-hash --no-default-features --features='rustc-hex'
+      - name: Test no_std
+        run: cargo test --no-default-features --features='rustc-hex'
 
-      - name: Test fixed-hash all-features
+      - name: Test all-features
         uses: actions-rs/cargo@v1
         with:
           command: test
-          args: -p fixed-hash --all-features
+          args: --all-features
 
   test_windows:
     name: Test Windows

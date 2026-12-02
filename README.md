@@ -2,14 +2,14 @@
 
 Provides macros to construct custom fixed-size hash types.
 
-This is a fork of [paritytech/fixed-hash](https://github.com/paritytech/parity-common/tree/master/fixed-hash).
+This is a fork of [paritytech/fixed-hash](https://github.com/paritytech/parity-common/tree/master/fixed-hash) intended to be used in [monero-rs](https://github.com/monero-rs) packages.
 
 ## Examples
 
 Simple 256 bit (32 bytes) hash type.
 
 ```rust
-use fixed_hash::construct_fixed_hash;
+use monero_fixed_hash::construct_fixed_hash;
 
 construct_fixed_hash! {
     /// My 256 bit hash type.
@@ -45,7 +45,7 @@ By default this is an standard library depending crate.
 For a `#[no_std]` environment use it as follows:
 
 ```
-fixed-hash = { version = "0.3", default-features = false }
+monero-fixed-hash = { version = "0.8", default-features = false }
 ```
 
 ### Available Features

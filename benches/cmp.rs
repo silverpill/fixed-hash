@@ -8,8 +8,8 @@
 
 //! Benchmarks for fixed-hash cmp implementation.
 
-use criterion::{criterion_group, criterion_main, BenchmarkId, Criterion};
-use fixed_hash::construct_fixed_hash;
+use criterion::{BenchmarkId, Criterion, criterion_group, criterion_main};
+use monero_fixed_hash::construct_fixed_hash;
 use std::hint::black_box;
 
 construct_fixed_hash! { pub struct H256(32); }
