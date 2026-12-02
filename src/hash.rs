@@ -500,11 +500,12 @@ macro_rules! impl_rand_for_fixed_hash {
 #[doc(hidden)]
 macro_rules! impl_rand_for_fixed_hash {
 	( $name:ident ) => {
-		impl $crate::rand::distributions::Distribution<$name> for $crate::rand::distributions::Standard {
+		impl $crate::rand::distr::Distribution<$name> for $crate::rand::distr::StandardUniform {
 			fn sample<R: $crate::rand::Rng + ?Sized>(&self, rng: &mut R) -> $name {
+				use $crate::rand::RngExt;
 				let mut ret = $name::zero();
 				for byte in ret.as_bytes_mut().iter_mut() {
-					*byte = rng.gen();
+					*byte = rng.random();
 				}
 				ret
 			}
@@ -518,13 +519,13 @@ macro_rules! impl_rand_for_fixed_hash {
 			where
 				R: $crate::rand::Rng + ?Sized,
 			{
-				use $crate::rand::distributions::Distribution;
-				*self = $crate::rand::distributions::Standard.sample(rng);
+				use $crate::rand::distr::Distribution;
+				*self = $crate::rand::distr::StandardUniform.sample(rng);
 			}
 
 			/// Assign `self` to a cryptographically random value.
 			pub fn randomize(&mut self) {
-				let mut rng = $crate::rand::rngs::OsRng;
+				let mut rng = $crate::rand::rand_core::UnwrapErr($crate::rand::rngs::SysRng);
 				self.randomize_using(&mut rng);
 			}
 
