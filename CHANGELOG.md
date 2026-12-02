@@ -5,7 +5,14 @@ The format is based on [Keep a Changelog].
 [Keep a Changelog]: http://keepachangelog.com/en/1.0.0/
 
 ## [Unreleased]
-### Breaking
+
+### Changed
+
+- Updated `rand` to 0.10.
+- Changed MSRV to `1.85`.
+
+### Removed
+
 - removed `byteorder` feature [#872](https://github.com/paritytech/parity-common/pull/872)
 
 ## [0.8.0] - 2022-09-20

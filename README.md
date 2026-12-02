@@ -45,7 +45,7 @@ By default this is an standard library depending crate.
 For a `#[no_std]` environment use it as follows:
 
 ```
-fixed-hash = { version = "0.3", default-features = false }
+fixed-hash = { version = "0.8", default-features = false }
 ```
 
 ### Available Features

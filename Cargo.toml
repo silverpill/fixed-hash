@@ -7,7 +7,7 @@ rust-version = "1.85"
 authors = ["Parity Technologies <admin@parity.io>"]
 edition = "2021"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/paritytech/parity-common"
+repository = "https://github.com/silverpill/fixed-hash"
 
 [package.metadata.docs.rs]
 features = ["quickcheck", "api-dummy"]
