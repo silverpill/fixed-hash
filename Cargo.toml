@@ -1,5 +1,5 @@
 [package]
-name = "fixed-hash"
+name = "monero-fixed-hash"
 version = "0.8.0"
 description = "Macros to define custom fixed-size hash types"
 readme = "README.md"

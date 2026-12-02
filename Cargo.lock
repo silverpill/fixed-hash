@@ -216,18 +216,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "fixed-hash"
-version = "0.8.0"
-dependencies = [
- "arbitrary",
- "criterion",
- "quickcheck",
- "rand",
- "rustc-hex",
- "static_assertions",
-]
-
-[[package]]
 name = "getrandom"
 version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -290,6 +278,18 @@ name = "memchr"
 version = "2.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5486aed0026218e61b8a01d5fbd5a0a134649abb71a0e53b7bc088529dced86e"
+
+[[package]]
+name = "monero-fixed-hash"
+version = "0.8.0"
+dependencies = [
+ "arbitrary",
+ "criterion",
+ "quickcheck",
+ "rand",
+ "rustc-hex",
+ "static_assertions",
+]
 
 [[package]]
 name = "num-traits"

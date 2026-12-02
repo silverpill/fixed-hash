@@ -238,7 +238,7 @@ mod from_low_u64 {
 #[cfg(feature = "rand")]
 mod rand {
 	use super::*;
-	use ::rand::{rngs::StdRng, SeedableRng};
+	use ::rand::{SeedableRng, rngs::StdRng};
 
 	#[test]
 	fn random() {
